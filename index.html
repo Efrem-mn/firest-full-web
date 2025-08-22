@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Animated Website 2025</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f4e4bc;
+            color: #3c2f2f;
+            overflow-x: hidden;
+        }
+
+        /* Header Section */
+        .hero {
+            height: 100vh;
+            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAMAAABHPGVmAAAAA1BMVEX///+nxBvIAAAASElEQVR4nO3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuxgABAFgD8ZwAAAAASUVORK5CYII=') repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            border-bottom: 4px solid #8b6f47;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            color: #8b6f47;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #8b6f47;
+            color: #fffaf0;
+            border: 2px solid #3c2f2f;
+            padding: 12px 24px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .cta-button:hover {
+            background-color: #a68a64;
+            transform: scale(1.05);
+        }
+
+        .cta-button:active {
+            animation: buttonPop 0.3s ease;
+        }
+        .cta-button a{
+            color: #3c2f2f;
+            text-decoration: none;
+            
+        }
+        @keyframes buttonPop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1) rotate(5deg); }
+            100% { transform: scale(1); }
+        }
+
+        /* Sidebar styles */
+        .sidebar {
+            width: 260px;
+            height: 100vh;
+            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAMAAABHPGVmAAAAA1BMVEX///+nxBvIAAAASElEQVR4nO3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuxgABAFgD8ZwAAAAASUVORK5CYII=') repeat;
+            position: fixed;
+            top: 0;
+            left: -260px;
+            transition: left 0.4s ease-in-out;
+            box-shadow: 3px 0 8px rgba(0, 0, 0, 0.3);
+            border-right: 4px solid #8b6f47;
+            z-index: 1000;
+        }
+
+        .sidebar.active {
+            left: 0;
+        }
+
+        .sidebar-header {
+            padding: 25px;
+            background-color: #d4a373;
+            color: #3c2f2f;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px dashed #8b6f47;
+        }
+
+        .sidebar-nav {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .sidebar-nav li {
+            padding: 12px 25px;
+        }
+
+        .sidebar-nav li a {
+            color: #3c2f2f;
+            text-decoration: none;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            transition: color 0.3s, background 0.3s;
+            padding: 8px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .sidebar-nav li a i {
+            margin-right: 10px;
+            font-size: 1.2em;
+            width: 20px;
+            text-align: center;
+        }
+        .sidebar-nav li a img{
+            width: 20px;
+        }
+
+        .sidebar-nav li a:hover {
+            color: #ffffff;
+            background: #8b6f47;
+            box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .sidebar-nav li a span {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    margin-left: 8px;
+}
+
+.sidebar.active .sidebar-nav li a span {
+    opacity: 1;
+}
+
+
+        .sidebar-nav li a.active span {
+            display: inline;
+            opacity: 1;
+        }
+
+        /* Toggle button */
+        .toggle-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #8b6f47;
+            color: #fffaf0;
+            border: 2px solid #3c2f2f;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 1em;
+            font-family: 'Courier New', Courier, monospace;
+            transition: background-color 0.3s, transform 0.2s, padding 0.3s;
+            z-index: 1001;
+            display: flex;
+            align-items: center;
+        }
+
+        .toggle-btn:hover {
+            background-color: #a68a64;
+            transform: scale(1.05);
+        }
+
+        .toggle-btn:active {
+            animation: buttonPop 0.3s ease;
+        }
+
+        .toggle-btn span {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            margin-left: 8px;
+        }
+
+        .toggle-btn.active span {
+            display: inline;
+            opacity: 1;
+        }
+
+        .toggle-btn.active {
+            padding: 10px 18px;
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: #fffaf0;
+            border-top: 2px dashed #8b6f47;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: #8b6f47;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            font-size: 1.1em;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Parallax Background */
+        .parallax {
+            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAMAAABHPGVmAAAAA1BMVEX///+nxBvIAAAASElEQVR4nO3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuxgABAFgD8ZwAAAAASUVORK5CYII=') repeat;
+            height: 400px;
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #3c2f2f;
+            font-size: 1.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Scroll Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <button class="toggle-btn" id="toggle-btn">
+        <i>☰</i><span>Ledger</span>
+    </button>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">The Archive</div>
+        <ul class="sidebar-nav">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li><a href="clock.html" class="nav-link"><img src="clock.png"><span>clock</span></a></li>
+            <li><a href="message.html" class="nav-link"><i class="fas fa-book"></i><span>message</span></a></li>
+            <li><a href="#" class="nav-link"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+            <li><a href="sign in.html" class="nav-link"><i class="fas fa-envelope"></i><span>sign in</span></a></li>
+            <li><a href="index.html" class="nav-link"><i class="fas fa-sign-out-alt"></i><span>Sign Out</span></a></li>
+        </ul>
+    </div>
+
+    <section class="hero">
+        <h1>Welcome to Our WebSite</h1>
+        <p>Explore Our Website Everday And Anywhere.</p>
+        <button class="cta-button"><a href="../web/slider/slider.html">Discover More</a></button>
+    </section>
+
+    <section class="section fade-in">
+        <h2>Our Story</h2>
+        <p>Step into a world where history meets modernity. Our Team preserves timeless stories with a touch of Wise  charm, enhanced hand and Brain.</p>
+    </section>
+
+    <div class="parallax">Join Yourself in This Beautiful History</div>
+
+    <section class="section fade-in">
+        <h2>Explore the Collection</h2>
+        <p>Discover curated records, Websites, and artifacts, brought to life By Our Team .</p>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        // Sidebar toggle
+        const toggleBtn = document.getElementById('toggle-btn');
+        const sidebar = document.getElementById('sidebar');
+
+        toggleBtn.addEventListener('click', () => {
+            sidebar.classList.toggle('active');
+            toggleBtn.classList.toggle('active');
+        });
+
+        toggleBtn.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            sidebar.classList.toggle('active');
+            toggleBtn.classList.toggle('active');
+        });
+
+        // Navigation text toggle
+        const navLinks = document.querySelectorAll('.nav-link');
+
+   navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+        if (link.getAttribute('href') === '#') {
+            e.preventDefault();
+            link.classList.toggle('active');
+        }
+    });
+
+    link.addEventListener('touchstart', (e) => {
+        if (link.getAttribute('href') === '#') {
+            e.preventDefault();
+            link.classList.toggle('active');
+        }
+    });
+});
+
+        // Scroll-triggered animations
+        gsap.utils.toArray('.fade-in').forEach(element => {
+            gsap.fromTo(element, 
+                { opacity: 0, y: 50 },
+                { 
+                    opacity: 1, 
+                    y: 0, 
+                    duration: 0.8, 
+                    ease: 'power2.out',
+                    scrollTrigger: {
+                        trigger: element,
+                        start: 'top 80%',
+                        toggleActions: 'play none none none'
+                    }
+                }
+            );
+        });
+
+        // Micro-animation for CTA button
+        const ctaButton = document.querySelector('.cta-button');
+        ctaButton.addEventListener('mouseenter', () => {
+            gsap.to(ctaButton, { scale: 1.1, duration: 0.3, ease: 'elastic.out(1, 0.3)' });
+        });
+
+        ctaButton.addEventListener('mouseleave', () => {
+            gsap.to(ctaButton, { scale: 1, duration: 1.3, ease: 'elastic.out(1, 0.3)' });
+        });
+    </script>
+</body>
+</html>
