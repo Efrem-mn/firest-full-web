@@ -68,3 +68,68 @@ content: 'Mins';
 #sec::after{
 content: 'Second';
 }
+@media (max-width: 1024px) {
+    .container {
+        width: 600px;
+        height: 160px;
+    }
+
+    .clock span {
+        font-size: 60px;
+        width: 90px;
+    }
+
+    .clock span::after {
+        font-size: 14px;
+    }
+
+    .container::before,
+    .container::after {
+        width: 140px;
+        height: 140px;
+    }
+}
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        height: 140px;
+    }
+
+    .clock {
+        gap: 10px;
+    }
+
+    .clock span {
+        font-size: 42px;
+        width: 70px;
+    }
+
+    .clock span::after {
+        font-size: 12px;
+        bottom: -10px;
+    }
+
+    .container::before {
+        width: 100px;
+        height: 100px;
+        left: -20px;
+        top: -40%;
+    }
+
+    .container::after {
+        width: 100px;
+        height: 100px;
+        right: -20px;
+        bottom: -40%;
+    }
+}
+@media (max-width: 480px) {
+    .clock span {
+        font-size: 34px;
+        width: 60px;
+    }
+
+    .clock span::after {
+        font-size: 10px;
+    }
+}
